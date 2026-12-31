@@ -1,0 +1,11 @@
+.git
+.env*
+**/.env*
+**/node_modules
+**/dist
+**/coverage
+**/*.log
+**/*.local
+**/.npmrc
+README.md
+docker-compose.yaml
